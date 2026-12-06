@@ -1,0 +1,6 @@
+# Final React Project Documentation
+The purpose of the application was to create a interactive watchlist and movie review logger application for myself, and for my friends. The application, called The Watchlist, incorporates the OMDb API to pull film information to build a watchlist and log reviews. The application uses React State to store information on a dynamic web page that does not require any page refreshes. 
+
+# AI Development Record
+The application was built with the assistance of Claude Sonnet 5.5. The initial prompt for Claude was “Draft an application using React State that utilizes OMDb's free API to create a movie watchlist and review logger. The code should be clean and semantic, with explanations of every element.” 
+The initial version of the site built by Claude did not work fully and had some issues with the star rating system which I was able to troubleshoot and resolve. I tested the application by logging and reviewing several movies at once. AI is very powerful at generating code, but requires extensive human testing and review. I think it’s especially important to have it explain everything that it’s doing in the code, otherwise it may sneak some problematic code in there.
